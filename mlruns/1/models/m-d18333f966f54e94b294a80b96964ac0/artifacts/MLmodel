@@ -1,0 +1,24 @@
+artifact_path: file:D:/thermal-excursion-mlops/mlruns/1/models/m-d18333f966f54e94b294a80b96964ac0/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.13.7
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.9.1
+    skops_trusted_types:
+    - numpy.dtype
+mlflow_version: 3.18.0
+model_id: m-d18333f966f54e94b294a80b96964ac0
+model_size_bytes: 108985
+model_uuid: m-d18333f966f54e94b294a80b96964ac0
+prompts: null
+run_id: b32864fd0175494a9f11b0bb9d17302d
+utc_time_created: '2026-12-07 09:17:55.690058'

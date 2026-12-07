@@ -1,0 +1,5 @@
+feature_set,number_of_features,validation_macro_f1,validation_accuracy
+original_features,8,0.811952418263409,0.8166666666666667
+temperature_and_cooling,10,0.811952418263409,0.8166666666666667
+route_and_load,11,0.811952418263409,0.8166666666666667
+all_features,13,0.811952418263409,0.8166666666666667

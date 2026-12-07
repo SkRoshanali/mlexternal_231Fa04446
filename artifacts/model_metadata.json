@@ -1,0 +1,17 @@
+{
+    "model_name": "Logistic Regression",
+    "features": [
+        "initial_temperature",
+        "ambient_temperature",
+        "route_duration",
+        "planned_door_openings",
+        "insulation_efficiency",
+        "compressor_efficiency",
+        "vehicle_load",
+        "traffic_alert"
+    ],
+    "target": "thermal_excursion",
+    "training_data": "V1 + V2 train and validation",
+    "selection_metric": "validation_macro_f1",
+    "model_registry_name": "Thermal_Excursion_Best_Model"
+}
